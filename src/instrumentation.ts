@@ -29,7 +29,7 @@ export async function register() {
     }
   }
 
-  if (process.env.VERCEL || process.env.SWEEPERS_DISABLED === "true") return;
+  if (process.env.VERCEL) return;
   const { iniciarBarridos } = await import("./lib/barridos");
   iniciarBarridos();
 }

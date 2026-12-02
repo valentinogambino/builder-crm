@@ -7,7 +7,7 @@
  * agente, eventos de webhook y corridas de automatizacion a medio procesar. Estos
  * barridos pegan cada SWEEP_INTERVAL_MIN (default 30) a los mismos endpoints que
  * usaba el cron de GitHub Actions, con el mismo secreto. En Vercel no corren (ahi
- * manda vercel.json + .github/workflows/sweepers.yml).
+ * mandan los crons de vercel.json).
  */
 
 const ENDPOINTS = [
