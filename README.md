@@ -123,7 +123,7 @@ Resumen (el detalle paso a paso esta en la skill `deploy-coolify`):
    `node scripts/verificar-instancia.mjs --url https://<dominio> --email ... --password ...`.
 
 Tambien funciona con `docker compose up -d --build` (solo la app; la base es
-Supabase) o en Vercel (`vercel.json` + barridos por GitHub Actions).
+Supabase) o en Vercel (barridos diarios por `vercel.json`).
 
 ## Adaptarlo a un cliente (sin tocar el nucleo)
 

@@ -208,9 +208,8 @@ un segundo. Lo que necesita base o navegador se prueba con `verificar-instancia`
 - **Datos demo** por `POST /api/seed/demo` (admin o `AGENT_WORKER_SECRET`): usan el
   conector `simulador` para que la demo responda; los reportes solo excluyen a los
   contactos creados desde `/simulador`.
-- **En Vercel** los barridos van por `vercel.json` + `.github/workflows/sweepers.yml`
-  (Hobby no permite crons frecuentes); en Coolify corren dentro del proceso
-  (`src/lib/barridos.ts`).
+- **En Vercel** los barridos van por los crons diarios de `vercel.json` (Hobby no admite más de uno
+  por día); en Coolify corren dentro del proceso (`src/lib/barridos.ts`).
 
 ## Comandos
 
