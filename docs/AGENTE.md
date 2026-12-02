@@ -20,7 +20,7 @@ y de Ajustes -> Agente.
 5. Si algo quedo colgado (el `after()` murio), los barridos (`GET` de
    `/api/agent/process`, `/api/webhooks/zernio`, `/api/automations/process` con el
    secreto) lo retoman: cada 30 min dentro del proceso en Coolify, o por
-   `vercel.json` + GitHub Actions en Vercel.
+   los crons diarios de `vercel.json` en Vercel.
 
 ## Cuando NO responde
 
